@@ -2,11 +2,9 @@
 
 ### Android APK Patcher & Signature Bypass Engine
 
-\<p align="center">
-&#x20; \<b>Patch. Modify. Take Control.\</b>
-&#x20; \<br>
-&#x20; An all-in-one Android APK modification toolkit.
-\</p>
+**Patch. Modify. Take Control.**
+
+An all-in-one Android APK modification toolkit.
 
 ---
 
@@ -43,20 +41,26 @@ Built with multiple hooking and interception technologies, KanonPatch provides a
 - English / Indonesian language toggle.
 - Clean and intuitive navigation.
 
+---
+
 ## 📱 Screenshots
 
-\<p align="center">   \<img src="[https://github.com/user-attachments/assets/ff3e0490-9a96-43ab-8396-6bbbe9be20e9](https://github.com/user-attachments/assets/ff3e0490-9a96-43ab-8396-6bbbe9be20e9)" width="32%">   \<img src="[https://github.com/user-attachments/assets/28dfcc52-9a88-451c-a256-2304c8291a99](https://github.com/user-attachments/assets/28dfcc52-9a88-451c-a256-2304c8291a99)" width="32%">   \<img src="[https://github.com/user-attachments/assets/59a3adca-7375-4042-9757-0921db204878](https://github.com/user-attachments/assets/59a3adca-7375-4042-9757-0921db204878)" width="32%"> \</p>
+| | |
+|:---:|:---:|
+| ![KanonPatch 1](https://github.com/user-attachments/assets/ff3e0490-9a96-43ab-8396-6bbbe9be20e9) | ![KanonPatch 2](https://github.com/user-attachments/assets/28dfcc52-9a88-451c-a256-2304c8291a99) |
+| ![KanonPatch 3](https://github.com/user-attachments/assets/59a3adca-7375-4042-9757-0921db204878) | ![KanonPatch 4](https://github.com/user-attachments/assets/4aa6d7ea-edba-45a7-8289-ab98711cbd77) |
+| ![KanonPatch 5](https://github.com/user-attachments/assets/f4f15d2d-7baf-42cc-9d2d-0623f2b0d01b) | |
 
-\<p align="center">   \<img src="[https://github.com/user-attachments/assets/4aa6d7ea-edba-45a7-8289-ab98711cbd77](https://github.com/user-attachments/assets/4aa6d7ea-edba-45a7-8289-ab98711cbd77)" width="32%">   \<img src="[https://github.com/user-attachments/assets/f4f15d2d-7baf-42cc-9d2d-0623f2b0d01b](https://github.com/user-attachments/assets/f4f15d2d-7baf-42cc-9d2d-0623f2b0d01b)" width="32%"> \</p>
+---
 
 ## 🔧 Compatibility
 
-| Requirement     | Support           |
-| --------------- | ----------------- |
-| Minimum Android | Android 9+        |
-| ARM64           | Supported         |
-| x86             | Java / ART engine |
-| PC Required     | No                |
+| Requirement | Support |
+|:---|:---|
+| Minimum Android | Android 9+ |
+| ARM64 | Supported |
+| x86 | Java / ART engine |
+| PC Required | No |
 
 *Native engine compatibility depends on the device architecture.*
 
@@ -64,9 +68,11 @@ Built with multiple hooking and interception technologies, KanonPatch provides a
 
 **Get the latest version of KanonPatch:**
 
-[→ Download from Releases](../../releases)
+### [⬇️ Download Latest Release](../../releases)
 
-KanonPatch is completely free to use. Development and maintenance will continue with a focus on improving features, compatibility, and stability.
+KanonPatch is completely free to use.
+
+Development and maintenance will continue with a focus on improving features, compatibility, and overall stability.
 
 ## ⚠️ Disclaimer
 
@@ -78,13 +84,13 @@ Users are responsible for ensuring that their activities comply with applicable 
 
 Have questions, suggestions, or want to support development?
 
-- **Email:** [kanonmystic@gmail.com](mailto\:kanonmystic@gmail.com)
-- **Support:** [Sociabuzz](https://sociabuzz.com/kanonmystic)
+- **Email:** [kanonmystic@gmail.com](mailto:kanonmystic@gmail.com)
+- **Sociabuzz:** [Support Kanon](https://sociabuzz.com/kanonmystic)
 
 ---
 
-\<p align="center">
-&#x20; \<b>KanonPatch\</b>
-&#x20; \<br>
-&#x20; \<sub>Made with passion by Kanon Mystic ♡\</sub>
-\</p>
+<p align="center">
+  <b>KanonPatch</b>
+  <br>
+  <sub>Made with passion by Kanon Mystic ♡</sub>
+</p>
