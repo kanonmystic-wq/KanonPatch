@@ -62,14 +62,6 @@ The fourth independent engine joins Java / ART, ShadowHook, and Seccomp SVC, int
 
 **Commercial Packer Support**
 
-Expanded support for applications protected by commercial packers, including:
-
-- SecNeo / Bangcle
-- Alibaba / AliProtect
-- Tencent Legu
-- AppSealing
-- Zimperium zDefend
-
 **Engine Improvements**
 
 - Isolated Engine Paths — each engine operates independently.
